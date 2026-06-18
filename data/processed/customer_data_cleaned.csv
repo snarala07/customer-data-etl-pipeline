@@ -1,0 +1,5 @@
+customer_id,name,city,salary
+1,Rahul,Hyderabad,50000.0
+2,Vikram,Toronto,75000.0
+3,John,Montreal,0.0
+5,David,Vancouver,65000.0
